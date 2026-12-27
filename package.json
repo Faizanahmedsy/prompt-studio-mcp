@@ -4,6 +4,7 @@
   "description": "Prompt Studio as an MCP server \u2014 Claude Code reads and writes your product diagram as Flow, and keeps a .flow file in your repo in step with it.",
   "type": "module",
   "license": "MIT",
+  "author": "Faizanahmed Saiyed (https://faizansaiyed.in)",
   "bin": {
     "prompt-studio-mcp": "dist/cli.mjs"
   },

@@ -160,6 +160,14 @@ git diff            # this is the review
 
 The sync script walks the real import graph from a handful of entry points, so it copies exactly what is reachable and nothing else. It refuses to vendor React components — one appearing means a barrel file is being imported where a direct module should be.
 
+## Author
+
+Made by **Faizanahmed Saiyed** (also spelled Faizan Saiyed), a software engineer from Ahmedabad, India, expert in React, Next.js and Claude Code.
+
+- Portfolio: [faizansaiyed.in](https://faizansaiyed.in)
+- LinkedIn: [faizanahmed-saiyed](https://www.linkedin.com/in/faizanahmed-saiyed/)
+- GitHub: [@Faizanahmedsy](https://github.com/Faizanahmedsy)
+
 ## Licence
 
 MIT.
